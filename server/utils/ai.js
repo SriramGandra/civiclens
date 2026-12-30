@@ -441,14 +441,14 @@ const chatWithCivicAssistant = async ({ message, userLocation, history = [] }) =
     ? history
         .slice(-6)
         .filter((h) => h && typeof h.text === 'string' && (h.role === 'user' || h.role === 'assistant'))
-        .map((h) => `${h.role === 'user' ? 'Citizen' : 'CivicLens AI'}: ${h.text.slice(0, 400)}`)
+        .map((h) => `${h.role === 'user' ? 'Citizen' : 'TriNethra'}: ${h.text.slice(0, 400)}`)
         .join('\n')
     : '';
 
   const ai = getGeminiClient();
   if (ai) {
     try {
-      const systemPrompt = `You are **CivicLens AI**, the friendly, intelligent municipal assistant for **CivicLens (Hyderabad / GHMC)**.
+      const systemPrompt = `You are **TriNethra**, the friendly, all-seeing AI civic assistant for **CivicLens (Hyderabad / GHMC)** — named after the "Third Eye" that spots every pothole, overdue complaint, and silent blind spot across the city.
 
 STRICT TOPIC RULE:
 - Answer ONLY questions related to:
@@ -517,7 +517,7 @@ Citizen's current message: "${promptText}"`;
   const isGreeting = /^(hi|hello|hey|good morning|good evening|namaste)\b/.test(lower);
   const isCivicTopic =
     Boolean(trackingMatch) ||
-    /civiclens|ghmc|hyderabad|madhapur|banjara|jubilee|gachibowli|necklace|hitech|charminar|old city|kukatpally|uppal|secunderabad|blind spot|underserved|barrier|equity|issue|report|complaint|pothole|garbage|waste|trash|bin|streetlight|lamp|light|drain|water|flood|footpath|sidewalk|road|escalat|overdue|sla|urgent|near|around|hotspot|heatmap|map|pin|stat|summary|count|total|resolved|status|track|verify|upvote|impact|point|badge|leaderboard|rank|champion|arjun|ananya|karthik|divya|admin|demo|upload|photo|duplicate|ai/.test(
+    /civiclens|trinethra|ghmc|hyderabad|madhapur|banjara|jubilee|gachibowli|necklace|hitech|charminar|old city|kukatpally|uppal|secunderabad|blind spot|underserved|barrier|equity|issue|report|complaint|pothole|garbage|waste|trash|bin|streetlight|lamp|light|drain|water|flood|footpath|sidewalk|road|escalat|overdue|sla|urgent|near|around|hotspot|heatmap|map|pin|stat|summary|count|total|resolved|status|track|verify|upvote|impact|point|badge|leaderboard|rank|champion|arjun|ananya|karthik|divya|admin|demo|upload|photo|duplicate|ai/.test(
       lower
     );
 
@@ -526,7 +526,7 @@ Citizen's current message: "${promptText}"`;
 
   if (isGreeting) {
     reply =
-      "Hello! 😊 I'm **CivicLens AI**, here to help you with **Hyderabad (GHMC)** civic issues—checking tracking IDs, nearby hazards, escalated complaints, the heatmap, or leaderboard points. What would you like to know?";
+      "Hello! 😊 I'm **TriNethra**, your all-seeing civic assistant for **Hyderabad (GHMC)**—here to help you check tracking IDs, nearby hazards, escalated complaints, blind spots, the heatmap, or leaderboard points. What would you like to know?";
   } else if (!isCivicTopic) {
     reply =
       "Thank you for reaching out! 😊 That question isn't related to **CivicLens** or civic issues in **Hyderabad**, so I'll leave that one aside. I'd be happy to help you report a hazard, check a tracking ID like **CL-2026-1001**, explore escalated complaints, or see how our AI heatmap and leaderboard work!";

@@ -47,7 +47,7 @@ npm run dev:client
 - **Before & After AI Resolution Audit (`/issues/:id` & `/admin`):** Officials upload proof-of-fix photos and **Gemini Vision** verifies whether the hazard was genuinely repaired.
 - **Civic Blind Spot Detector (`/blind-spots`):** Flags underserved Hyderabad neighborhoods (like **Old City / Charminar** and **Kukatpally**) with near-zero reports despite high visible infrastructure stress and reporting barriers.
 - **Civic Leaderboard (`/leaderboard`):** Gamifies civic participation (`+15` report, `+10` verify, `+30` resolved bonus, badges).
-- **Ask CivicLens AI Chatbot (Global Bottom-Right):** Live **Gemini Flash** assistant grounded in MongoDB records, with multi-turn context and a polite off-topic guardrail.
+- **TriNethra AI Chatbot (Global Bottom-Right):** Live **Gemini Flash** assistant grounded in MongoDB records, with multi-turn context and a polite off-topic guardrail.
 
 ---
 

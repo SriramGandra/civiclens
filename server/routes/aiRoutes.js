@@ -120,7 +120,7 @@ router.post('/chat', async (req, res) => {
     return res.json(result);
   } catch (err) {
     console.error('[AI] Chat error:', err);
-    return res.status(500).json({ message: 'CivicLens AI Assistant is temporarily unavailable.' });
+    return res.status(500).json({ message: 'TriNethra is temporarily unavailable.' });
   }
 });
 

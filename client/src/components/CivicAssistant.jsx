@@ -42,7 +42,7 @@ export default function CivicAssistant() {
   const [messages, setMessages] = useState([
     {
       role: 'assistant',
-      text: "Hi! I'm **CivicLens AI**, connected live to the municipal issue database. Ask me about nearby hazards, escalated overdue complaints, or any tracking ID like **CL-2026-1001**.",
+      text: "Hi! I'm **TriNethra** — your all-seeing civic eye for Hyderabad, connected live to the GHMC issue database. Ask me about nearby hazards, escalated complaints, silent blind spots, or any tracking ID like **CL-2026-1001**.",
       matchedIssues: [],
     },
   ]);
@@ -106,7 +106,7 @@ export default function CivicAssistant() {
         ...prev,
         {
           role: 'assistant',
-          text: 'Sorry, I could not reach the CivicLens AI server right now. Please make sure the backend is running.',
+          text: 'Sorry, TriNethra could not reach the CivicLens server right now. Please try again in a moment.',
           matchedIssues: [],
         },
       ]);
@@ -127,17 +127,17 @@ export default function CivicAssistant() {
                 <Sparkles className="w-4 h-4 text-sky-300" />
               </div>
               <div>
-                <h3 className="text-sm font-bold leading-tight">CivicLens AI Assistant</h3>
+                <h3 className="text-sm font-bold leading-tight">TriNethra</h3>
                 <p className="text-[10px] text-sky-200 flex items-center gap-1">
                   <span className="w-1.5 h-1.5 rounded-full bg-emerald-400 animate-pulse" />
-                  Live database connected
+                  CivicLens Third Eye · Live DB
                 </p>
               </div>
             </div>
             <button
               onClick={() => setOpen(false)}
               className="p-1.5 rounded-lg hover:bg-white/10 transition-colors"
-              aria-label="Close AI Assistant"
+              aria-label="Close TriNethra"
             >
               <X className="w-4 h-4" />
             </button>
@@ -231,7 +231,7 @@ export default function CivicAssistant() {
               type="text"
               value={input}
               onChange={(e) => setInput(e.target.value)}
-              placeholder="Ask about issues, CL-2026-1001..."
+              placeholder="Ask TriNethra about issues, CL-2026-1001..."
               className="flex-1 px-3 py-2 rounded-xl bg-slate-100 text-xs focus:outline-none focus:ring-2 focus:ring-blue-500/30 focus:bg-white border border-transparent focus:border-blue-400"
             />
             <button
@@ -258,7 +258,7 @@ export default function CivicAssistant() {
           <MessageSquareText className="w-5 h-5 text-sky-300" />
         )}
         <span className="text-xs font-bold tracking-wide">
-          {open ? 'Close AI' : 'Ask CivicLens AI'}
+          {open ? 'Close TriNethra' : 'Ask TriNethra'}
         </span>
       </button>
     </div>
