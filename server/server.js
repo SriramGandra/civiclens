@@ -44,6 +44,16 @@ app.use(express.urlencoded({ extended: true }));
 // Static uploads directory
 app.use('/uploads', express.static(uploadsDir));
 
+// Friendly root status route
+app.get('/', (_req, res) => {
+  res.json({
+    service: 'CivicLens API (Hyderabad / GHMC)',
+    status: 'running',
+    health: '/api/health',
+    issues: '/api/issues',
+  });
+});
+
 // Health check
 app.get('/api/health', (_req, res) => {
   res.json({
