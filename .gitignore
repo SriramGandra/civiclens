@@ -1,0 +1,24 @@
+# Dependencies
+node_modules/
+server/node_modules/
+client/node_modules/
+
+# Environment variables (NEVER commit secrets!)
+.env
+server/.env
+client/.env
+client/.env.local
+
+# Build output
+client/dist/
+dist/
+
+# Logs & OS files
+*.log
+.DS_Store
+Thumbs.db
+
+# Ignore ad-hoc runtime uploads while keeping the 10 seeded Hyderabad JPEG photos
+server/uploads/*
+!server/uploads/seed-*.jpg
+!server/uploads/.gitkeep

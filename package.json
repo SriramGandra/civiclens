@@ -1,0 +1,15 @@
+{
+  "name": "civiclens",
+  "version": "1.0.0",
+  "private": true,
+  "description": "CivicLens – AI-Powered Civic Issue Reporting (MERN Stack)",
+  "scripts": {
+    "install:all": "npm --prefix server install && npm --prefix client install",
+    "seed": "npm --prefix server run seed",
+    "dev:server": "npm --prefix server run dev",
+    "start:server": "npm --prefix server start",
+    "dev:client": "npm --prefix client run dev",
+    "build:client": "npm --prefix client run build"
+  }
+}
+
