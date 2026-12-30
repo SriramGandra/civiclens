@@ -38,7 +38,7 @@ const ensureSeedImages = () => {
 const seed = async () => {
   const uri = process.env.MONGO_URI || 'mongodb://127.0.0.1:27017/civiclens';
   await mongoose.connect(uri);
-  console.log(`[Seed] Connected to MongoDB: ${uri}`);
+  console.log(`[Seed] Connected to MongoDB: ${mongoose.connection.host}/${mongoose.connection.name}`);
 
   ensureSeedImages();
 
